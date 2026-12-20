@@ -184,6 +184,24 @@
           "States": [{ "Title": "sources" }],
           "UUID": "com.elgato.streamdeck.profile.openchild"
         },
+        "2,1": {
+          "ActionID": "c18f7736-6d8e-4511-a5d4-2ce0426549cb",
+          "LinkedTitle": true,
+          "Name": "Filter",
+          "Plugin": {
+            "Name": "OBS Studio",
+            "UUID": "com.elgato.obsstudio",
+            "Version": "3.0.3.31"
+          },
+          "Resources": null,
+          "Settings": {
+            "filter": "filter__source_record__dota2_eyetrack",
+            "source": "scene__nolive__dota2_eyetracker"
+          },
+          "State": 1,
+          "States": [{ "Title": "source\nrecord" }, {}],
+          "UUID": "com.elgato.obsstudio.filter.state"
+        },
         "2,2": {
           "ActionID": "316ec079-95be-4a24-ba9b-60428e0c6dab",
           "LinkedTitle": true,
@@ -324,7 +342,7 @@
             "backgroundSrcMap": { "0": "", "1": "" },
             "id": "Kaf1onYk8eUNG-UaThkHy",
             "instanceUuid": "4c4ed369-4b2d-4f20-be3c-43e41abf87c7",
-            "state": 1,
+            "state": 0,
             "title": { "0": "vcam", "1": "vcam" },
             "toggleOffAction": {
               "args": [],
