@@ -249,6 +249,29 @@
           "States": [{ "Title": "comeback" }],
           "UUID": "com.elgato.streamdeck.profile.openchild"
         },
+        "3,2": {
+          "ActionID": "4ba28943-fc1c-4993-82b8-d090f3c69eac",
+          "LinkedTitle": true,
+          "Name": "Source Visibility",
+          "Plugin": {
+            "Name": "OBS Studio",
+            "UUID": "com.elgato.obsstudio",
+            "Version": "3.0.3.31"
+          },
+          "Resources": null,
+          "Settings": {
+            "collection": "collection__dota2",
+            "icon": "scene",
+            "scene": "scene__metascene",
+            "sceneitemid": 69,
+            "sceneitemname": "scene__layer_ig__dotabod",
+            "sceneitemscene": "scene__metascene",
+            "toplevelscene": "scene__metascene"
+          },
+          "State": 1,
+          "States": [{ "Title": "dotabod" }, {}],
+          "UUID": "com.elgato.obsstudio.source"
+        },
         "3,3": {
           "ActionID": "7d7a3bce-ad13-429a-82df-9b33ea333631",
           "LinkedTitle": true,
@@ -301,7 +324,7 @@
             "backgroundSrcMap": { "0": "", "1": "" },
             "id": "Kaf1onYk8eUNG-UaThkHy",
             "instanceUuid": "4c4ed369-4b2d-4f20-be3c-43e41abf87c7",
-            "state": 0,
+            "state": 1,
             "title": { "0": "vcam", "1": "vcam" },
             "toggleOffAction": {
               "args": [],
@@ -335,7 +358,7 @@
             "id": "-Ojykn_Yj-v5fo3dDCcAE",
             "instanceUuid": "4c4ed369-4b2d-4f20-be3c-43e41abf87c7",
             "state": 0,
-            "title": { "0": "eyetracker prod", "1": "eyetracker ftp" },
+            "title": { "0": "eyetracker\nprod", "1": "eyetracker\nftp" },
             "toggleOffAction": {
               "args": [],
               "id": "fd4787db-5af6-43dc-8625-78e1f5bb73d7",
