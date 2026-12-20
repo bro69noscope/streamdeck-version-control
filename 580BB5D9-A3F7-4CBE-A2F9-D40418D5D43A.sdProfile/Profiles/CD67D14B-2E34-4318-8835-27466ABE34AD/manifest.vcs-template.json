@@ -194,7 +194,7 @@
                   "Plugin": {
                     "Name": "Streamer.Bot",
                     "UUID": "bot.streamer.streamdeck",
-                    "Version": "1.2.0.5"
+                    "Version": "1.2.1.11"
                   },
                   "Resources": null,
                   "Settings": {
