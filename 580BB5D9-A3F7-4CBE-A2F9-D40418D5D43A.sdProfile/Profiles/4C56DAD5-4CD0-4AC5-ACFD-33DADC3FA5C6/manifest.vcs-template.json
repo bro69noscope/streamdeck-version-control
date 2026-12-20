@@ -17,6 +17,39 @@
           "States": [{ "Title": "brb" }],
           "UUID": "com.elgato.streamdeck.profile.openchild"
         },
+        "0,2": {
+          "ActionID": "582a5966-38cc-4da2-9d4c-72a82f26aaa4",
+          "LinkedTitle": true,
+          "Name": "Action Switch",
+          "Plugin": {
+            "Name": "Streamer.Bot",
+            "UUID": "bot.streamer.streamdeck",
+            "Version": "1.2.3.0"
+          },
+          "Resources": null,
+          "Settings": {
+            "_uuid": "00000000-0000-0000-0000-000000000000",
+            "backgroundColorMap": { "0": null, "1": null },
+            "backgroundSrcMap": { "0": "", "1": "" },
+            "id": "Kaf1onYk8eUNG-UaThkHy",
+            "instanceUuid": "4c4ed369-4b2d-4f20-be3c-43e41abf87c7",
+            "state": 0,
+            "title": { "0": "vcam", "1": "vcam" },
+            "toggleOffAction": {
+              "args": [],
+              "id": "ae7bbb67-8bc9-4662-97ae-c0ae8b9f4755",
+              "name": "sbact__DisableVirtualCam"
+            },
+            "toggleOnAction": {
+              "args": [],
+              "id": "6ddfb373-fc41-4812-a619-ca31bf9a5230",
+              "name": "sbact__EnableVirtualCam"
+            }
+          },
+          "State": 1,
+          "States": [{}, {}],
+          "UUID": "bot.streamer.streamdeck.action-switch"
+        },
         "0,3": {
           "ActionID": "24d92745-55ef-4bab-af39-108449d4ee4d",
           "LinkedTitle": true,
@@ -407,6 +440,29 @@
           "States": [{ "Title": "obs center" }],
           "UUID": "com.elgato.streamdeck.multiactions.routine"
         },
+        "6,2": {
+          "ActionID": "f710cfac-e81a-4248-8208-17774f270834",
+          "LinkedTitle": true,
+          "Name": "WebSocket Message",
+          "Plugin": {
+            "Name": "Web Requests",
+            "UUID": "gg.datagram.web-requests",
+            "Version": "0.1.1.0"
+          },
+          "Resources": null,
+          "Settings": {
+            "body": "ActivateStreamFeedApp",
+            "url": "ws://127.0.0.1:50000/ahk/command"
+          },
+          "State": 1,
+          "States": [
+            {
+              "Image": "Images/NQ5GO604LD7CNCK6K0G0384AGKZ.png",
+              "Title": "activate\nfeedapp"
+            }
+          ],
+          "UUID": "gg.datagram.web-requests.websocket"
+        },
         "6,3": {
           "ActionID": "ce4ccfb5-ab0f-4d24-a489-cf78cecf7d34",
           "LinkedTitle": true,
@@ -542,53 +598,17 @@
           "Settings": {
             "Coalesce": true,
             "Hotkeys": [
-              {
-                "KeyCmd": false,
-                "KeyCtrl": true,
-                "KeyModifiers": 7,
-                "KeyOption": true,
-                "KeyShift": true,
-                "NativeCode": 135,
-                "QTKeyCode": 16777287,
-                "VKeyCode": 135
-              },
-              {
-                "KeyCmd": false,
-                "KeyCtrl": false,
-                "KeyModifiers": 0,
-                "KeyOption": false,
-                "KeyShift": false,
-                "NativeCode": 146,
-                "QTKeyCode": 33554431,
-                "VKeyCode": -1
-              },
-              {
-                "KeyCmd": false,
-                "KeyCtrl": false,
-                "KeyModifiers": 0,
-                "KeyOption": false,
-                "KeyShift": false,
-                "NativeCode": 146,
-                "QTKeyCode": 33554431,
-                "VKeyCode": -1
-              },
-              {
-                "KeyCmd": false,
-                "KeyCtrl": false,
-                "KeyModifiers": 0,
-                "KeyOption": false,
-                "KeyShift": false,
-                "NativeCode": 146,
-                "QTKeyCode": 33554431,
-                "VKeyCode": -1
-              }
+              { "KeyModifiers": 7, "QTKeyCode": 16777287, "VKeyCode": 135 },
+              { "KeyModifiers": 0, "QTKeyCode": 33554431, "VKeyCode": -1 },
+              { "KeyModifiers": 0, "QTKeyCode": 33554431, "VKeyCode": -1 },
+              { "KeyModifiers": 0, "QTKeyCode": 33554431, "VKeyCode": -1 }
             ]
           },
           "State": 1,
           "States": [
             {
               "Image": "Images/3DQRWSV6JD42TAELI4IAWS5O84Z.webp",
-              "Title": "HK\nactivate\nsever"
+              "Title": "activate\nnlls\nsever"
             }
           ],
           "UUID": "com.elgato.streamdeck.system.hotkey"

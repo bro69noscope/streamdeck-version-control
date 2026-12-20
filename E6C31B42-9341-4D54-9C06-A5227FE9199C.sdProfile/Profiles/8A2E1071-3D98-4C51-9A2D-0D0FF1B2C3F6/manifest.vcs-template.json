@@ -463,6 +463,29 @@
           "States": [{ "Title": "obs center" }],
           "UUID": "com.elgato.streamdeck.multiactions.routine"
         },
+        "6,2": {
+          "ActionID": "f84bb320-fa1a-44a4-885a-635d82e21367",
+          "LinkedTitle": true,
+          "Name": "WebSocket Message",
+          "Plugin": {
+            "Name": "Web Requests",
+            "UUID": "gg.datagram.web-requests",
+            "Version": "0.1.1.0"
+          },
+          "Resources": null,
+          "Settings": {
+            "body": "ActivateStreamFeedApp",
+            "url": "ws://127.0.0.1:50000/ahk/command"
+          },
+          "State": 1,
+          "States": [
+            {
+              "Image": "Images/3EPKTJL4DL3NTANFC4MFKAM09SZ.png",
+              "Title": "activate\nfeedapp"
+            }
+          ],
+          "UUID": "gg.datagram.web-requests.websocket"
+        },
         "6,3": {
           "ActionID": "2c09a0ed-64ba-4294-ba28-dae3cb798bdb",
           "LinkedTitle": true,
