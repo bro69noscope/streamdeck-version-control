@@ -17,38 +17,57 @@
           "States": [{ "Title": "brb" }],
           "UUID": "com.elgato.streamdeck.profile.openchild"
         },
-        "0,2": {
-          "ActionID": "582a5966-38cc-4da2-9d4c-72a82f26aaa4",
+        "0,1": {
+          "ActionID": "101dde45-988d-40ea-8351-732c97041e78",
           "LinkedTitle": true,
-          "Name": "Action Switch",
+          "Name": "WebSocket Message",
+          "Plugin": {
+            "Name": "Web Requests",
+            "UUID": "gg.datagram.web-requests",
+            "Version": "0.1.0"
+          },
+          "Resources": null,
+          "Settings": {
+            "body": "refit",
+            "url": "{{REPOSITORY_PYTHON_WS_BASE_URL}}/windows"
+          },
+          "State": 1,
+          "States": [
+            {
+              "Image": "Images/4W7N2TNIMP3WN1GHB1FW8M29M4Z.webp",
+              "Title": "pretty\nscripts"
+            }
+          ],
+          "UUID": "gg.datagram.web-requests.websocket"
+        },
+        "0,2": {
+          "ActionID": "2e470233-a0e6-471d-ac1a-56a0b847c0e2",
+          "LinkedTitle": true,
+          "Name": "Action",
           "Plugin": {
             "Name": "Streamer.Bot",
             "UUID": "bot.streamer.streamdeck",
-            "Version": "1.2.3.0"
+            "Version": "1.2.0.5"
           },
           "Resources": null,
           "Settings": {
             "_uuid": "00000000-0000-0000-0000-000000000000",
-            "backgroundColorMap": { "0": null, "1": null },
-            "backgroundSrcMap": { "0": "", "1": "" },
-            "id": "Kaf1onYk8eUNG-UaThkHy",
+            "backgroundColorMap": { "0": null },
+            "backgroundSrcMap": { "0": "" },
+            "id": "PybWHe_kBSArCb_swBQdZ",
             "instanceUuid": "4c4ed369-4b2d-4f20-be3c-43e41abf87c7",
-            "state": 0,
-            "title": { "0": "vcam", "1": "vcam" },
-            "toggleOffAction": {
+            "keyDownAction": {
               "args": [],
-              "id": "ae7bbb67-8bc9-4662-97ae-c0ae8b9f4755",
-              "name": "sbact__DisableVirtualCam"
+              "id": "2d04c060-cab9-49a1-97ef-b3573e48f661",
+              "name": "sbact__ResetAll"
             },
-            "toggleOnAction": {
-              "args": [],
-              "id": "6ddfb373-fc41-4812-a619-ca31bf9a5230",
-              "name": "sbact__EnableVirtualCam"
-            }
+            "keyDownLongAction": { "args": [], "id": "", "name": "" },
+            "keyUpAction": { "args": [], "id": "", "name": "" },
+            "title": { "0": "reset\nall" }
           },
           "State": 1,
-          "States": [{}, {}],
-          "UUID": "bot.streamer.streamdeck.action-switch"
+          "States": [{}],
+          "UUID": "bot.streamer.streamdeck.action"
         },
         "0,3": {
           "ActionID": "24d92745-55ef-4bab-af39-108449d4ee4d",
@@ -81,27 +100,53 @@
           "UUID": "com.elgato.streamdeck.profile.openchild"
         },
         "1,1": {
-          "ActionID": "101dde45-988d-40ea-8351-732c97041e78",
+          "ActionID": "23be17ad-d02d-4050-b6a3-e622f7c9171f",
           "LinkedTitle": true,
-          "Name": "WebSocket Message",
+          "Name": "Create Folder",
           "Plugin": {
-            "Name": "Web Requests",
-            "UUID": "gg.datagram.web-requests",
-            "Version": "0.1.0"
+            "Name": "Create Folder",
+            "UUID": "com.elgato.streamdeck.profile.openchild",
+            "Version": "1.0"
           },
           "Resources": null,
-          "Settings": {
-            "body": "refit",
-            "url": "{{REPOSITORY_PYTHON_WS_BASE_URL}}/windows"
-          },
+          "Settings": { "ProfileUUID": "c2fec1bd-07df-4ffe-a09f-20eabbcfdb6f" },
           "State": 1,
           "States": [
             {
-              "Image": "Images/4W7N2TNIMP3WN1GHB1FW8M29M4Z.webp",
-              "Title": "pretty\nscripts"
+              "Image": "Images/479KQQGGR145H5B4IBQ70NCKA4Z.webp",
+              "Title": "scripts"
             }
           ],
-          "UUID": "gg.datagram.web-requests.websocket"
+          "UUID": "com.elgato.streamdeck.profile.openchild"
+        },
+        "1,2": {
+          "ActionID": "ea93a760-6364-421c-a36e-d3de5c92d7b2",
+          "LinkedTitle": true,
+          "Name": "Action",
+          "Plugin": {
+            "Name": "Streamer.Bot",
+            "UUID": "bot.streamer.streamdeck",
+            "Version": "1.2.0.5"
+          },
+          "Resources": null,
+          "Settings": {
+            "_uuid": "00000000-0000-0000-0000-000000000000",
+            "backgroundColorMap": { "0": null },
+            "backgroundSrcMap": { "0": "" },
+            "id": "TjAx95TV0LhiLgYMv5mel",
+            "instanceUuid": "4c4ed369-4b2d-4f20-be3c-43e41abf87c7",
+            "keyDownAction": {
+              "args": [],
+              "id": "5a63350f-9e97-447c-9d91-990dad7dd458",
+              "name": "sbact__TemporaryCamZoom"
+            },
+            "keyDownLongAction": { "args": [], "id": "", "name": "" },
+            "keyUpAction": { "args": [], "id": "", "name": "" },
+            "title": { "0": "zoom" }
+          },
+          "State": 1,
+          "States": [{}],
+          "UUID": "bot.streamer.streamdeck.action"
         },
         "1,3": {
           "ActionID": "6629fe9d-0bf8-41d1-a565-e03c5a675ea2",
@@ -139,25 +184,34 @@
           "States": [{ "Title": "sources" }],
           "UUID": "com.elgato.streamdeck.profile.openchild"
         },
-        "2,1": {
-          "ActionID": "23be17ad-d02d-4050-b6a3-e622f7c9171f",
+        "2,2": {
+          "ActionID": "316ec079-95be-4a24-ba9b-60428e0c6dab",
           "LinkedTitle": true,
-          "Name": "Create Folder",
+          "Name": "Action",
           "Plugin": {
-            "Name": "Create Folder",
-            "UUID": "com.elgato.streamdeck.profile.openchild",
-            "Version": "1.0"
+            "Name": "Streamer.Bot",
+            "UUID": "bot.streamer.streamdeck",
+            "Version": "1.2.1.11"
           },
           "Resources": null,
-          "Settings": { "ProfileUUID": "c2fec1bd-07df-4ffe-a09f-20eabbcfdb6f" },
+          "Settings": {
+            "_uuid": "00000000-0000-0000-0000-000000000000",
+            "backgroundColorMap": { "0": null },
+            "backgroundSrcMap": { "0": "" },
+            "id": "lqRFCQS-nnH8N5mf-nAuk",
+            "instanceUuid": "4c4ed369-4b2d-4f20-be3c-43e41abf87c7",
+            "keyDownAction": {
+              "args": [],
+              "id": "50507a65-e072-47a0-926a-2e25b8439687",
+              "name": "sbact__HideAlwaysHideClones"
+            },
+            "keyDownLongAction": { "args": [], "id": "", "name": "" },
+            "keyUpAction": { "args": [], "id": "", "name": "" },
+            "title": { "0": "hide\nalways_hide" }
+          },
           "State": 1,
-          "States": [
-            {
-              "Image": "Images/479KQQGGR145H5B4IBQ70NCKA4Z.webp",
-              "Title": "scripts"
-            }
-          ],
-          "UUID": "com.elgato.streamdeck.profile.openchild"
+          "States": [{}],
+          "UUID": "bot.streamer.streamdeck.action"
         },
         "2,3": {
           "ActionID": "fa7fb2db-991c-4696-aea4-91b0de349f21",
@@ -231,92 +285,71 @@
           "States": [{ "Title": "hard game" }],
           "UUID": "com.elgato.streamdeck.profile.openchild"
         },
-        "4,2": {
-          "ActionID": "2e470233-a0e6-471d-ac1a-56a0b847c0e2",
-          "LinkedTitle": true,
-          "Name": "Action",
-          "Plugin": {
-            "Name": "Streamer.Bot",
-            "UUID": "bot.streamer.streamdeck",
-            "Version": "1.2.0.5"
-          },
-          "Resources": null,
-          "Settings": {
-            "_uuid": "00000000-0000-0000-0000-000000000000",
-            "backgroundColorMap": { "0": null },
-            "backgroundSrcMap": { "0": "" },
-            "id": "PybWHe_kBSArCb_swBQdZ",
-            "instanceUuid": "4c4ed369-4b2d-4f20-be3c-43e41abf87c7",
-            "keyDownAction": {
-              "args": [],
-              "id": "2d04c060-cab9-49a1-97ef-b3573e48f661",
-              "name": "sbact__ResetAll"
-            },
-            "keyDownLongAction": { "args": [], "id": "", "name": "" },
-            "keyUpAction": { "args": [], "id": "", "name": "" },
-            "title": { "0": "reset\nall" }
-          },
-          "State": 1,
-          "States": [{}],
-          "UUID": "bot.streamer.streamdeck.action"
-        },
         "5,1": {
-          "ActionID": "316ec079-95be-4a24-ba9b-60428e0c6dab",
+          "ActionID": "582a5966-38cc-4da2-9d4c-72a82f26aaa4",
           "LinkedTitle": true,
-          "Name": "Action",
+          "Name": "Action Switch",
           "Plugin": {
             "Name": "Streamer.Bot",
             "UUID": "bot.streamer.streamdeck",
-            "Version": "1.2.1.11"
+            "Version": "1.2.3.0"
           },
           "Resources": null,
           "Settings": {
             "_uuid": "00000000-0000-0000-0000-000000000000",
-            "backgroundColorMap": { "0": null },
-            "backgroundSrcMap": { "0": "" },
-            "id": "lqRFCQS-nnH8N5mf-nAuk",
+            "backgroundColorMap": { "0": null, "1": null },
+            "backgroundSrcMap": { "0": "", "1": "" },
+            "id": "Kaf1onYk8eUNG-UaThkHy",
             "instanceUuid": "4c4ed369-4b2d-4f20-be3c-43e41abf87c7",
-            "keyDownAction": {
+            "state": 0,
+            "title": { "0": "vcam", "1": "vcam" },
+            "toggleOffAction": {
               "args": [],
-              "id": "50507a65-e072-47a0-926a-2e25b8439687",
-              "name": "sbact__HideAlwaysHideClones"
+              "id": "ae7bbb67-8bc9-4662-97ae-c0ae8b9f4755",
+              "name": "sbact__DisableVirtualCam"
             },
-            "keyDownLongAction": { "args": [], "id": "", "name": "" },
-            "keyUpAction": { "args": [], "id": "", "name": "" },
-            "title": { "0": "hide\nalways_hide" }
+            "toggleOnAction": {
+              "args": [],
+              "id": "6ddfb373-fc41-4812-a619-ca31bf9a5230",
+              "name": "sbact__EnableVirtualCam"
+            }
           },
           "State": 1,
-          "States": [{}],
-          "UUID": "bot.streamer.streamdeck.action"
+          "States": [{}, {}],
+          "UUID": "bot.streamer.streamdeck.action-switch"
         },
         "5,2": {
-          "ActionID": "ea93a760-6364-421c-a36e-d3de5c92d7b2",
+          "ActionID": "72b8b4f7-e5a6-48e0-9f47-fb91ee8cf626",
           "LinkedTitle": true,
-          "Name": "Action",
+          "Name": "Action Switch",
           "Plugin": {
             "Name": "Streamer.Bot",
             "UUID": "bot.streamer.streamdeck",
-            "Version": "1.2.0.5"
+            "Version": "1.2.3.0"
           },
           "Resources": null,
           "Settings": {
             "_uuid": "00000000-0000-0000-0000-000000000000",
-            "backgroundColorMap": { "0": null },
-            "backgroundSrcMap": { "0": "" },
-            "id": "TjAx95TV0LhiLgYMv5mel",
+            "backgroundColorMap": { "0": null, "1": null },
+            "backgroundSrcMap": { "0": "", "1": "" },
+            "id": "-Ojykn_Yj-v5fo3dDCcAE",
             "instanceUuid": "4c4ed369-4b2d-4f20-be3c-43e41abf87c7",
-            "keyDownAction": {
+            "state": 0,
+            "title": { "0": "eyetracker prod", "1": "eyetracker ftp" },
+            "toggleOffAction": {
               "args": [],
-              "id": "5a63350f-9e97-447c-9d91-990dad7dd458",
-              "name": "sbact__TemporaryCamZoom"
+              "id": "fd4787db-5af6-43dc-8625-78e1f5bb73d7",
+              "name": "sbact__SetEyetrackerToProd"
             },
-            "keyDownLongAction": { "args": [], "id": "", "name": "" },
-            "keyUpAction": { "args": [], "id": "", "name": "" },
-            "title": { "0": "zoom" }
+            "toggleOnAction": {
+              "args": [],
+              "id": "f5c2f04a-ab31-47e6-930f-fd9ac2c4f6ff",
+              "name": "sbact__SetEyetrackerToFtp"
+            }
           },
           "State": 1,
-          "States": [{}],
-          "UUID": "bot.streamer.streamdeck.action"
+          "States": [{}, {}],
+          "UUID": "bot.streamer.streamdeck.action-switch"
         },
         "5,3": {
           "ActionID": "4efb765e-e7cb-4b89-bf13-d00db8f5190f",

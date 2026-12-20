@@ -51,25 +51,29 @@
           "LinkedTitle": true,
           "Name": "Action",
           "Plugin": {
-            "Name": "Streamer.bot",
+            "Name": "Streamer.Bot",
             "UUID": "bot.streamer.streamdeck",
-            "Version": "1.1.1.2"
+            "Version": "1.2.3.0"
           },
           "Resources": null,
           "Settings": {
             "_uuid": "00000000-0000-0000-0000-000000000000",
-            "backgroundColorMap": { "0": null },
-            "backgroundSrcMap": { "0": "" },
-            "id": "H7jUDRq1-vWSOlo3Dv89y",
-            "instanceUuid": "8d766545-29f3-4fc4-9765-8d2a72b86250",
-            "keyDownAction": {
+            "backgroundColorMap": { "0": null, "1": null },
+            "backgroundSrcMap": { "0": "", "1": "" },
+            "id": "Kaf1onYk8eUNG-UaThkHy",
+            "instanceUuid": "4c4ed369-4b2d-4f20-be3c-43e41abf87c7",
+            "state": 1,
+            "title": { "0": "eyetracker prod", "1": "eyetracker ftp" },
+            "toggleOffAction": {
               "args": [],
-              "id": "75e9b2ad-0446-43c5-a842-ceb1ca70a896",
-              "name": "sbact__SetBrb1"
+              "id": "fd4787db-5af6-43dc-8625-78e1f5bb73d7",
+              "name": "sbact__SetEyetrackerToProd"
             },
-            "keyDownLongAction": { "args": [], "id": "", "name": "" },
-            "keyUpAction": { "args": [], "id": "", "name": "" },
-            "title": { "0": "brb 1" }
+            "toggleOnAction": {
+              "args": [],
+              "id": "f5c2f04a-ab31-47e6-930f-fd9ac2c4f6ff",
+              "name": "sbact__SetEyetrackerToFtp"
+            }
           },
           "State": 1,
           "States": [{}],
