@@ -105,6 +105,35 @@
           "UUID": "bot.streamer.streamdeck.action"
         },
         "3,0": {
+          "ActionID": "ac3e593b-52cb-4e4e-b37f-f390468cebef",
+          "LinkedTitle": true,
+          "Name": "Action",
+          "Plugin": {
+            "Name": "Streamer.Bot",
+            "UUID": "bot.streamer.streamdeck",
+            "Version": "1.2.3.0"
+          },
+          "Resources": null,
+          "Settings": {
+            "_uuid": "00000000-0000-0000-0000-000000000000",
+            "backgroundColorMap": { "0": null },
+            "backgroundSrcMap": { "0": "" },
+            "id": "Jntojed_ZisuU3pvsDcqS",
+            "instanceUuid": "4c4ed369-4b2d-4f20-be3c-43e41abf87c7",
+            "keyDownAction": {
+              "args": [],
+              "id": "e61caf56-f30e-4e55-b655-51e68b732c00",
+              "name": "sbact__SetBrb2 (Copy)"
+            },
+            "keyDownLongAction": { "args": [], "id": "", "name": "" },
+            "keyUpAction": { "args": [], "id": "", "name": "" },
+            "title": { "0": "brb 3" }
+          },
+          "State": 1,
+          "States": [{}],
+          "UUID": "bot.streamer.streamdeck.action"
+        },
+        "4,0": {
           "ActionID": "802338eb-8393-44d1-82b9-bdb11f5e7395",
           "LinkedTitle": true,
           "Name": "Action",
@@ -133,7 +162,7 @@
           "States": [{}],
           "UUID": "bot.streamer.streamdeck.action"
         },
-        "4,0": {
+        "5,0": {
           "ActionID": "fc1c9e6e-b3a1-4358-8d34-b2e3c23ad63e",
           "LinkedTitle": true,
           "Name": "Action",
