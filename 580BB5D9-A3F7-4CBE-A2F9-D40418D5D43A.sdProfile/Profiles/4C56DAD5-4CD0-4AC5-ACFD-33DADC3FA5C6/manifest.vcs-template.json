@@ -59,7 +59,7 @@
             "keyDownAction": {
               "args": [],
               "id": "2d04c060-cab9-49a1-97ef-b3573e48f661",
-              "name": "sbact__ResetAll"
+              "name": "sbAct__ResetAll"
             },
             "keyDownLongAction": { "args": [], "id": "", "name": "" },
             "keyUpAction": { "args": [], "id": "", "name": "" },
@@ -138,7 +138,7 @@
             "keyDownAction": {
               "args": [],
               "id": "5a63350f-9e97-447c-9d91-990dad7dd458",
-              "name": "sbact__TemporaryCamZoom"
+              "name": "sbAct__TemporaryCamZoom"
             },
             "keyDownLongAction": { "args": [], "id": "", "name": "" },
             "keyUpAction": { "args": [], "id": "", "name": "" },
@@ -221,7 +221,7 @@
             "keyDownAction": {
               "args": [],
               "id": "50507a65-e072-47a0-926a-2e25b8439687",
-              "name": "sbact__HideAlwaysHideClones"
+              "name": "sbAct__HideAlwaysHideClones"
             },
             "keyDownLongAction": { "args": [], "id": "", "name": "" },
             "keyUpAction": { "args": [], "id": "", "name": "" },
@@ -347,12 +347,12 @@
             "toggleOffAction": {
               "args": [],
               "id": "ae7bbb67-8bc9-4662-97ae-c0ae8b9f4755",
-              "name": "sbact__DisableVirtualCam"
+              "name": "sbAct__DisableVirtualCam"
             },
             "toggleOnAction": {
               "args": [],
               "id": "6ddfb373-fc41-4812-a619-ca31bf9a5230",
-              "name": "sbact__EnableVirtualCam"
+              "name": "sbAct__EnableVirtualCam"
             }
           },
           "State": 1,
@@ -380,12 +380,12 @@
             "toggleOffAction": {
               "args": [],
               "id": "fd4787db-5af6-43dc-8625-78e1f5bb73d7",
-              "name": "sbact__SetEyetrackerToProd"
+              "name": "sbAct__SetEyetrackerToProd"
             },
             "toggleOnAction": {
               "args": [],
               "id": "f5c2f04a-ab31-47e6-930f-fd9ac2c4f6ff",
-              "name": "sbact__SetEyetrackerToFtp"
+              "name": "sbAct__SetEyetrackerToFtp"
             }
           },
           "State": 1,
@@ -411,7 +411,7 @@
             "keyDownAction": {
               "args": [],
               "id": "a50651eb-eaad-43fb-86ad-1ac315808a75",
-              "name": "sbact__RefreshAlerts"
+              "name": "sbAct__RefreshAlerts"
             },
             "keyDownLongAction": { "args": [], "id": "", "name": "" },
             "keyUpAction": { "args": [], "id": "", "name": "" },
@@ -487,7 +487,7 @@
                     "keyDownAction": {
                       "args": [],
                       "id": "d70c66c9-450d-4f56-a8f7-51d3f221b52c",
-                      "name": "sbact__SetDocksForCenterMonitor"
+                      "name": "sbAct__SetDocksForCenterMonitor"
                     },
                     "keyDownLongAction": { "args": [], "id": "", "name": "" },
                     "keyUpAction": { "args": [], "id": "", "name": "" },
@@ -556,7 +556,7 @@
             "keyDownAction": {
               "args": [],
               "id": "964ba814-12a8-4089-8ea9-b445e744a22f",
-              "name": "sbact__SkipAlert"
+              "name": "sbAct__SkipAlert"
             },
             "keyDownLongAction": { "args": [], "id": "", "name": "" },
             "keyUpAction": { "args": [], "id": "", "name": "" },
@@ -632,7 +632,7 @@
                     "keyDownAction": {
                       "args": [],
                       "id": "8737d48c-cc69-443d-a98f-63e4e9e09655",
-                      "name": "sbact__SetDocksForRightMonitor"
+                      "name": "sbAct__SetDocksForRightMonitor"
                     },
                     "keyDownLongAction": { "args": [], "id": "", "name": "" },
                     "keyUpAction": { "args": [], "id": "", "name": "" },

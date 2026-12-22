@@ -38,12 +38,12 @@
             "toggleOffAction": {
               "args": [],
               "id": "ecec52cf-bda3-495c-a3d5-e800682176d7",
-              "name": "sbact__MuteUsbOut"
+              "name": "sbAct__MuteUsbOut"
             },
             "toggleOnAction": {
               "args": [],
               "id": "e4bf0f0d-350e-40f7-b2d4-5f9226b181c0",
-              "name": "sbact__UnmuteUsbOutMuteAllOthers"
+              "name": "sbAct__UnmuteUsbOutMuteAllOthers"
             }
           },
           "State": 1,
@@ -71,12 +71,12 @@
             "toggleOffAction": {
               "args": [],
               "id": "edefa931-2ec5-4207-b31f-bcfaa55bbdf4",
-              "name": "sbact__MuteAuxSend1"
+              "name": "sbAct__MuteAuxSend1"
             },
             "toggleOnAction": {
               "args": [],
               "id": "b3972f10-293d-4378-b7dd-f910a771795f",
-              "name": "sbact__UnmuteAuxSend1"
+              "name": "sbAct__UnmuteAuxSend1"
             }
           },
           "State": 1,
@@ -104,12 +104,12 @@
             "toggleOffAction": {
               "args": [],
               "id": "ce4a8588-ada7-45ba-9385-9f891c424326",
-              "name": "sbact__Mute5And6Channels"
+              "name": "sbAct__Mute5And6Channels"
             },
             "toggleOnAction": {
               "args": [],
               "id": "16f70f42-e06c-4b80-9841-52424dc3708d",
-              "name": "sbact__Unmute5And6Channels"
+              "name": "sbAct__Unmute5And6Channels"
             }
           },
           "State": 1,
@@ -137,12 +137,12 @@
             "toggleOffAction": {
               "args": [],
               "id": "34344d2e-0b40-4bcc-85c6-da95fd7bd99d",
-              "name": "sbact__Mute11And12Channels"
+              "name": "sbAct__Mute11And12Channels"
             },
             "toggleOnAction": {
               "args": [],
               "id": "aa46a27d-eef4-4f00-9c5b-520e33588535",
-              "name": "sbact__Unmute11And12Channels"
+              "name": "sbAct__Unmute11And12Channels"
             }
           },
           "State": 1,
@@ -170,12 +170,12 @@
             "toggleOffAction": {
               "args": [],
               "id": "37c52aa7-fcd7-45c1-b382-f24344b159d2",
-              "name": "sbact__Mute7And8Channels"
+              "name": "sbAct__Mute7And8Channels"
             },
             "toggleOnAction": {
               "args": [],
               "id": "a97ebd94-664e-47e8-8506-3a5c47264b85",
-              "name": "sbact__Unmute7And8Channels"
+              "name": "sbAct__Unmute7And8Channels"
             }
           },
           "State": 1,

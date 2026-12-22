@@ -36,7 +36,7 @@
             "keyDownAction": {
               "args": [],
               "id": "b485a409-a30f-4f98-9d85-a27f6e5c60c3",
-              "name": "sbact__SetSceneCenterMonitor"
+              "name": "sbAct__SetSceneCenterMonitor"
             },
             "keyDownLongAction": { "args": [], "id": "", "name": "" },
             "keyUpAction": { "args": [], "id": "", "name": "" },
@@ -80,7 +80,7 @@
             "keyDownAction": {
               "args": [],
               "id": "dbb95da9-5e23-4d80-b5c3-11cfc11870e2",
-              "name": "sbact__SetSceneLounge"
+              "name": "sbAct__SetSceneLounge"
             },
             "keyDownLongAction": { "args": [], "id": "", "name": "" },
             "keyUpAction": { "args": [], "id": "", "name": "" },
@@ -129,7 +129,7 @@
                     "keyDownAction": {
                       "args": [],
                       "id": "977f38a3-ba07-4c39-afe1-eb79e9b4d72a",
-                      "name": "sbact__SetSceneObsProdShowoff"
+                      "name": "sbAct__SetSceneObsProdShowoff"
                     },
                     "keyDownLongAction": { "args": [], "id": "", "name": "" },
                     "keyUpAction": { "args": [], "id": "", "name": "" },
@@ -181,7 +181,7 @@
                     "keyDownAction": {
                       "args": [],
                       "id": "d70c66c9-450d-4f56-a8f7-51d3f221b52c",
-                      "name": "sbact__SetDocksForCenterMonitor"
+                      "name": "sbAct__SetDocksForCenterMonitor"
                     },
                     "keyDownLongAction": { "args": [], "id": "", "name": "" },
                     "keyUpAction": { "args": [], "id": "", "name": "" },
@@ -234,12 +234,12 @@
             "toggleOffAction": {
               "args": [],
               "id": "267dbfc1-596a-4cd8-9779-0ffa66726ca5",
-              "name": "sbact__HideFacecam"
+              "name": "sbAct__HideFacecam"
             },
             "toggleOnAction": {
               "args": [],
               "id": "1b8e887d-51e1-467c-bd50-73d0bbcfcfc5",
-              "name": "sbact__ShowFacecam"
+              "name": "sbAct__ShowFacecam"
             }
           },
           "State": 1,
@@ -267,12 +267,12 @@
             "toggleOffAction": {
               "args": [],
               "id": "ae7bbb67-8bc9-4662-97ae-c0ae8b9f4755",
-              "name": "sbact__DisableVirtualCam"
+              "name": "sbAct__DisableVirtualCam"
             },
             "toggleOnAction": {
               "args": [],
               "id": "6ddfb373-fc41-4812-a619-ca31bf9a5230",
-              "name": "sbact__EnableVirtualCam"
+              "name": "sbAct__EnableVirtualCam"
             }
           },
           "State": 1,
@@ -300,12 +300,12 @@
             "toggleOffAction": {
               "args": [],
               "id": "fd4787db-5af6-43dc-8625-78e1f5bb73d7",
-              "name": "sbact__SetEyetrackerToProd"
+              "name": "sbAct__SetEyetrackerToProd"
             },
             "toggleOnAction": {
               "args": [],
               "id": "f5c2f04a-ab31-47e6-930f-fd9ac2c4f6ff",
-              "name": "sbact__SetEyetrackerToFtp"
+              "name": "sbAct__SetEyetrackerToFtp"
             }
           },
           "State": 1,
@@ -331,7 +331,7 @@
             "keyDownAction": {
               "args": [],
               "id": "a50651eb-eaad-43fb-86ad-1ac315808a75",
-              "name": "sbact__RefreshAlerts"
+              "name": "sbAct__RefreshAlerts"
             },
             "keyDownLongAction": { "args": [], "id": "", "name": "" },
             "keyUpAction": { "args": [], "id": "", "name": "" },
@@ -407,7 +407,7 @@
                     "keyDownAction": {
                       "args": [],
                       "id": "0ba0202d-40cb-487c-8fe9-0a865328b363",
-                      "name": "sbact__SetDocksForCenterMonitor"
+                      "name": "sbAct__SetDocksForCenterMonitor"
                     },
                     "keyDownLongAction": { "args": [], "id": "", "name": "" },
                     "keyUpAction": { "args": [], "id": "", "name": "" },
@@ -476,7 +476,7 @@
             "keyDownAction": {
               "args": [],
               "id": "964ba814-12a8-4089-8ea9-b445e744a22f",
-              "name": "sbact__SkipAlert"
+              "name": "sbAct__SkipAlert"
             },
             "keyDownLongAction": { "args": [], "id": "", "name": "" },
             "keyUpAction": { "args": [], "id": "", "name": "" },
@@ -552,7 +552,7 @@
                     "keyDownAction": {
                       "args": [],
                       "id": "d70c66c9-450d-4f56-a8f7-51d3f221b52c",
-                      "name": "sbact__SetDocksForCenterMonitor"
+                      "name": "sbAct__SetDocksForCenterMonitor"
                     },
                     "keyDownLongAction": { "args": [], "id": "", "name": "" },
                     "keyUpAction": { "args": [], "id": "", "name": "" },

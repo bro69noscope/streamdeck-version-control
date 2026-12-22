@@ -38,12 +38,12 @@
             "toggleOffAction": {
               "args": [],
               "id": "862fdc40-4a37-452f-9f3b-3361cf150876",
-              "name": "sbact__HideAlerts"
+              "name": "sbAct__HideAlerts"
             },
             "toggleOnAction": {
               "args": [],
               "id": "979e750f-e196-4e92-9e00-65f13ad178e5",
-              "name": "sbact__ShowAlerts"
+              "name": "sbAct__ShowAlerts"
             }
           },
           "State": 1,
@@ -71,12 +71,12 @@
             "toggleOffAction": {
               "args": [],
               "id": "6f17c6a8-b9b8-4334-91ff-e7ff5a3babdc",
-              "name": "sbact__HideEyetracker"
+              "name": "sbAct__HideEyetracker"
             },
             "toggleOnAction": {
               "args": [],
               "id": "b8be51c1-ef8d-4be8-938b-1e5cecfb3c29",
-              "name": "sbact__ShowEyetracker"
+              "name": "sbAct__ShowEyetracker"
             }
           },
           "State": 1,
