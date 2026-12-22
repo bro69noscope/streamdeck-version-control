@@ -34,6 +34,21 @@
           ],
           "UUID": "com.elgato.streamdeck.profile.rotate"
         },
+        "0,1": {
+          "ActionID": "5ddeea72-c1d1-40a3-939a-2cd820a86f8d",
+          "LinkedTitle": true,
+          "Name": "Record",
+          "Plugin": {
+            "Name": "OBS Studio",
+            "UUID": "com.elgato.obsstudio",
+            "Version": "3.0.3.31"
+          },
+          "Resources": null,
+          "Settings": { "isInMultiAction": false },
+          "State": 1,
+          "States": [{}, {}],
+          "UUID": "com.elgato.obsstudio.record"
+        },
         "0,2": {
           "ActionID": "ef2e9a62-9b04-4516-8c63-240a07aa1a73",
           "LinkedTitle": true,
@@ -68,47 +83,6 @@
           "UUID": "com.barraider.spotifyshuffle"
         },
         "1,0": {
-          "ActionID": "5ddeea72-c1d1-40a3-939a-2cd820a86f8d",
-          "LinkedTitle": true,
-          "Name": "Record",
-          "Plugin": {
-            "Name": "OBS Studio",
-            "UUID": "com.elgato.obsstudio",
-            "Version": "3.0.3.31"
-          },
-          "Resources": null,
-          "Settings": { "isInMultiAction": false },
-          "State": 1,
-          "States": [{}, {}],
-          "UUID": "com.elgato.obsstudio.record"
-        },
-        "1,2": {
-          "ActionID": "19af6689-3ba8-4661-8821-8ea91074f170",
-          "LinkedTitle": true,
-          "Name": "Previous Song",
-          "Plugin": {
-            "Name": "Spotify Integration",
-            "UUID": "com.barraider.spotify",
-            "Version": "3.3.2"
-          },
-          "Resources": null,
-          "Settings": { "keyImage": "", "tokenExists": true, "version": "2.9" },
-          "State": 1,
-          "States": [
-            {
-              "FontFamily": "",
-              "FontSize": 19,
-              "FontStyle": "",
-              "FontUnderline": false,
-              "OutlineThickness": 2,
-              "ShowTitle": true,
-              "TitleAlignment": "bottom",
-              "TitleColor": "#ffffff"
-            }
-          ],
-          "UUID": "com.barraider.spotifyprev"
-        },
-        "2,0": {
           "ActionID": "5806047d-f4bf-4a83-b75c-d301477946d2",
           "LinkedTitle": true,
           "Name": "Liked Song Toggle",
@@ -141,7 +115,7 @@
           ],
           "UUID": "com.barraider.spotifylikesong"
         },
-        "2,1": {
+        "1,1": {
           "ActionID": "3e1bdba1-3ce9-45e5-9e46-b4796fd3ee48",
           "LinkedTitle": true,
           "Name": "Repeat Mode",
@@ -175,6 +149,98 @@
             {}
           ],
           "UUID": "com.barraider.spotifyrepeat"
+        },
+        "1,2": {
+          "ActionID": "19af6689-3ba8-4661-8821-8ea91074f170",
+          "LinkedTitle": true,
+          "Name": "Previous Song",
+          "Plugin": {
+            "Name": "Spotify Integration",
+            "UUID": "com.barraider.spotify",
+            "Version": "3.3.2"
+          },
+          "Resources": null,
+          "Settings": { "keyImage": "", "tokenExists": true, "version": "2.9" },
+          "State": 1,
+          "States": [
+            {
+              "FontFamily": "",
+              "FontSize": 19,
+              "FontStyle": "",
+              "FontUnderline": false,
+              "OutlineThickness": 2,
+              "ShowTitle": true,
+              "TitleAlignment": "bottom",
+              "TitleColor": "#ffffff"
+            }
+          ],
+          "UUID": "com.barraider.spotifyprev"
+        },
+        "2,0": {
+          "ActionID": "a74bd1b5-4d97-4848-92f0-68bf2feaf4b3",
+          "LinkedTitle": true,
+          "Name": "Volume Set",
+          "Plugin": {
+            "Name": "Spotify Integration",
+            "UUID": "com.barraider.spotify",
+            "Version": "3.3.2"
+          },
+          "Resources": null,
+          "Settings": {
+            "keyImage": null,
+            "showVolumeLevel": true,
+            "tokenExists": true,
+            "version": "2.9",
+            "volumeParam": "100"
+          },
+          "State": 1,
+          "States": [
+            {
+              "FontFamily": "",
+              "FontSize": 16,
+              "FontStyle": "",
+              "FontUnderline": false,
+              "OutlineThickness": 2,
+              "ShowTitle": true,
+              "Title": "100%",
+              "TitleAlignment": "bottom",
+              "TitleColor": "#ffffff"
+            }
+          ],
+          "UUID": "com.barraider.spotifyvolset"
+        },
+        "2,1": {
+          "ActionID": "0fd389cc-1401-498c-87ff-206bf461b9a4",
+          "LinkedTitle": true,
+          "Name": "Volume Set",
+          "Plugin": {
+            "Name": "Spotify Integration",
+            "UUID": "com.barraider.spotify",
+            "Version": "3.3.2"
+          },
+          "Resources": null,
+          "Settings": {
+            "keyImage": null,
+            "showVolumeLevel": false,
+            "tokenExists": true,
+            "version": "2.9",
+            "volumeParam": "80"
+          },
+          "State": 1,
+          "States": [
+            {
+              "FontFamily": "",
+              "FontSize": 16,
+              "FontStyle": "",
+              "FontUnderline": false,
+              "OutlineThickness": 2,
+              "ShowTitle": true,
+              "Title": "80%",
+              "TitleAlignment": "bottom",
+              "TitleColor": "#ffffff"
+            }
+          ],
+          "UUID": "com.barraider.spotifyvolset"
         },
         "2,2": {
           "ActionID": "5ae063dd-4bd2-43db-b8f7-c5033cfd7abb",
@@ -224,98 +290,6 @@
           "UUID": "com.barraider.spotifyplaypause"
         },
         "3,0": {
-          "ActionID": "a74bd1b5-4d97-4848-92f0-68bf2feaf4b3",
-          "LinkedTitle": true,
-          "Name": "Volume Set",
-          "Plugin": {
-            "Name": "Spotify Integration",
-            "UUID": "com.barraider.spotify",
-            "Version": "3.3.2"
-          },
-          "Resources": null,
-          "Settings": {
-            "keyImage": null,
-            "showVolumeLevel": true,
-            "tokenExists": true,
-            "version": "2.9",
-            "volumeParam": "100"
-          },
-          "State": 1,
-          "States": [
-            {
-              "FontFamily": "",
-              "FontSize": 16,
-              "FontStyle": "",
-              "FontUnderline": false,
-              "OutlineThickness": 2,
-              "ShowTitle": true,
-              "Title": "100%",
-              "TitleAlignment": "bottom",
-              "TitleColor": "#ffffff"
-            }
-          ],
-          "UUID": "com.barraider.spotifyvolset"
-        },
-        "3,1": {
-          "ActionID": "0fd389cc-1401-498c-87ff-206bf461b9a4",
-          "LinkedTitle": true,
-          "Name": "Volume Set",
-          "Plugin": {
-            "Name": "Spotify Integration",
-            "UUID": "com.barraider.spotify",
-            "Version": "3.3.2"
-          },
-          "Resources": null,
-          "Settings": {
-            "keyImage": null,
-            "showVolumeLevel": false,
-            "tokenExists": true,
-            "version": "2.9",
-            "volumeParam": "80"
-          },
-          "State": 1,
-          "States": [
-            {
-              "FontFamily": "",
-              "FontSize": 16,
-              "FontStyle": "",
-              "FontUnderline": false,
-              "OutlineThickness": 2,
-              "ShowTitle": true,
-              "Title": "80%",
-              "TitleAlignment": "bottom",
-              "TitleColor": "#ffffff"
-            }
-          ],
-          "UUID": "com.barraider.spotifyvolset"
-        },
-        "3,2": {
-          "ActionID": "470d45fe-e2d9-4298-920c-f30c49ad4c34",
-          "LinkedTitle": true,
-          "Name": "Next Song",
-          "Plugin": {
-            "Name": "Spotify Integration",
-            "UUID": "com.barraider.spotify",
-            "Version": "3.3.2"
-          },
-          "Resources": null,
-          "Settings": { "keyImage": "", "tokenExists": true, "version": "2.9" },
-          "State": 1,
-          "States": [
-            {
-              "FontFamily": "",
-              "FontSize": 19,
-              "FontStyle": "",
-              "FontUnderline": false,
-              "OutlineThickness": 2,
-              "ShowTitle": true,
-              "TitleAlignment": "bottom",
-              "TitleColor": "#ffffff"
-            }
-          ],
-          "UUID": "com.barraider.spotifynext"
-        },
-        "4,0": {
           "ActionID": "e748c208-76c5-4fa7-8db9-0b0d2dbe5c69",
           "LinkedTitle": true,
           "Name": "Volume Up",
@@ -347,7 +321,7 @@
           ],
           "UUID": "com.barraider.spotifyvolup"
         },
-        "4,1": {
+        "3,1": {
           "ActionID": "fca2cd3b-bb49-45cb-b538-a9b564cd87db",
           "LinkedTitle": true,
           "Name": "Volume Down",
@@ -363,6 +337,96 @@
             "tokenExists": true,
             "version": "2.9",
             "volumeParam": "10"
+          },
+          "State": 1,
+          "States": [
+            {
+              "FontFamily": "",
+              "FontSize": 16,
+              "FontStyle": "",
+              "FontUnderline": false,
+              "OutlineThickness": 2,
+              "ShowTitle": true,
+              "TitleAlignment": "bottom",
+              "TitleColor": "#ffffff"
+            }
+          ],
+          "UUID": "com.barraider.spotifyvoldown"
+        },
+        "3,2": {
+          "ActionID": "470d45fe-e2d9-4298-920c-f30c49ad4c34",
+          "LinkedTitle": true,
+          "Name": "Next Song",
+          "Plugin": {
+            "Name": "Spotify Integration",
+            "UUID": "com.barraider.spotify",
+            "Version": "3.3.2"
+          },
+          "Resources": null,
+          "Settings": { "keyImage": "", "tokenExists": true, "version": "2.9" },
+          "State": 1,
+          "States": [
+            {
+              "FontFamily": "",
+              "FontSize": 19,
+              "FontStyle": "",
+              "FontUnderline": false,
+              "OutlineThickness": 2,
+              "ShowTitle": true,
+              "TitleAlignment": "bottom",
+              "TitleColor": "#ffffff"
+            }
+          ],
+          "UUID": "com.barraider.spotifynext"
+        },
+        "4,0": {
+          "ActionID": "7a210d11-fc81-4814-9f17-85960366e40c",
+          "LinkedTitle": true,
+          "Name": "Volume Up",
+          "Plugin": {
+            "Name": "Spotify Integration",
+            "UUID": "com.barraider.spotify",
+            "Version": "3.3.2"
+          },
+          "Resources": null,
+          "Settings": {
+            "keyImage": null,
+            "showVolumeLevel": true,
+            "tokenExists": true,
+            "version": "2.9",
+            "volumeParam": "5"
+          },
+          "State": 1,
+          "States": [
+            {
+              "FontFamily": "",
+              "FontSize": 16,
+              "FontStyle": "",
+              "FontUnderline": false,
+              "OutlineThickness": 2,
+              "ShowTitle": true,
+              "TitleAlignment": "bottom",
+              "TitleColor": "#ffffff"
+            }
+          ],
+          "UUID": "com.barraider.spotifyvolup"
+        },
+        "4,1": {
+          "ActionID": "eab2552a-8b02-480e-a3d6-54b9164705b8",
+          "LinkedTitle": true,
+          "Name": "Volume Down",
+          "Plugin": {
+            "Name": "Spotify Integration",
+            "UUID": "com.barraider.spotify",
+            "Version": "3.3.2"
+          },
+          "Resources": null,
+          "Settings": {
+            "keyImage": null,
+            "showVolumeLevel": true,
+            "tokenExists": true,
+            "version": "2.9",
+            "volumeParam": "5"
           },
           "State": 1,
           "States": [
